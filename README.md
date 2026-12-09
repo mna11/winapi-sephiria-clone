@@ -1,6 +1,6 @@
 <div align="center">
     <h1>Sephiria Clone Project</h1>
-    <img src="Docs/Main.jpg" alt="Steam Image - Sephiria" width="500">
+    <img src="Docs/main.jpg" alt="Steam Image - Sephiria" width="500">
     <p>C++ | Win32 API | GDI+ | 1인 프로젝트</p>
     <p><b>2D 로그라이크 게임 《세피리아》의 전투, 스테이지 진행 및 성장 시스템을 재현한   모작 프로젝트</b></p>
     <img src="https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20">
@@ -29,28 +29,28 @@
 
 <table>
   <tr>
-    <td width="30%"><img src="docs/map-editor.gif" alt="맵 에디터" /><br/><sub><b>맵 에디터</b></sub></td>
-    <td width="30%"><img src="docs/start-scene.gif" alt="시작 화면" /><br/><sub><b>시작 화면</b></sub></td>
+    <td width="30%"><img src="Docs/map-editor.gif" alt="맵 에디터" /><br/><sub><b>맵 에디터</b></sub></td>
+    <td width="30%"><img src="Docs/start-scene.gif" alt="시작 화면" /><br/><sub><b>시작 화면</b></sub></td>
   </tr>
   <tr>
-    <td width="30%"><img src="docs/status.gif" alt="스테이터스" /><br/><sub><b>스테이터스</b></sub></td>
-    <td width="30%"><img src="docs/inventory.gif" alt="인벤토리" /><br/><sub><b>인벤토리</b></sub></td>
+    <td width="30%"><img src="Docs/status.gif" alt="스테이터스" /><br/><sub><b>스테이터스</b></sub></td>
+    <td width="30%"><img src="Docs/inventory.gif" alt="인벤토리" /><br/><sub><b>인벤토리</b></sub></td>
   </tr>
   <tr>
-    <td width="30%"><img src="docs/battle.gif" alt="전투" /><br/><sub><b>전투</b></sub></td>
-    <td width="30%"><img src="docs/stage-change.gif" alt="스테이지 이동" /><br/><sub><b>스테이지 이동</b></sub></td>
+    <td width="30%"><img src="Docs/battle.gif" alt="전투" /><br/><sub><b>전투</b></sub></td>
+    <td width="30%"><img src="Docs/stage-change.gif" alt="스테이지 이동" /><br/><sub><b>스테이지 이동</b></sub></td>
   </tr>
   <tr>
-    <td width="30%"><img src="docs/shop.gif" alt="상점" /><br/><sub><b>상점</b></sub></td>
-    <td width="30%"><img src="docs/anvil.gif" alt="모루" /><br/><sub><b>모루</b></sub></td>
+    <td width="30%"><img src="Docs/shop.gif" alt="상점" /><br/><sub><b>상점</b></sub></td>
+    <td width="30%"><img src="Docs/anvil.gif" alt="모루" /><br/><sub><b>모루</b></sub></td>
   </tr>
   <tr>
-    <td width="30%"><img src="docs/fishing.gif" alt="낚시" /><br/><sub><b>낚시 미니게임</b></sub></td>
-    <td width="30%"><img src="docs/boss-battle.gif" alt="보스전" /><br/><sub><b>보스전</b></sub></td>
+    <td width="30%"><img src="Docs/fishing.gif" alt="낚시" /><br/><sub><b>낚시 미니게임</b></sub></td>
+    <td width="30%"><img src="Docs/boss-battle.gif" alt="보스전" /><br/><sub><b>보스전</b></sub></td>
   </tr>
   <tr>
-    <td width="30%"><img src="docs/sephirite.gif" alt="세피로트"/><br/><sub><b>아이템 획득 - 세피로트</b></sub></td>
-    <td width="30%"><img src="docs/end-scene.gif" alt="결과 화면" /><br/><sub><b>결과 화면</b></sub></td>
+    <td width="30%"><img src="Docs/sephirite.gif" alt="세피로트"/><br/><sub><b>아이템 획득 - 세피로트</b></sub></td>
+    <td width="30%"><img src="Docs/end-scene.gif" alt="결과 화면" /><br/><sub><b>결과 화면</b></sub></td>
   </tr>
 </table>
 
