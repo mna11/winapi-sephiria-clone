@@ -6,7 +6,7 @@
     <img src="https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20">
     <img src="https://img.shields.io/badge/Win32 API-0078D4?style=flat-square" alt="Win 32API">
     <img src="https://img.shields.io/badge/FMOD-ffffff?style=flat-square&logo=fmod&logoColor=000000" alt="FMOD">
-    <p><a href="#프로젝트-정보">프로젝트 정보</a> · <a href="#게임 프리뷰">게임 프리뷰</a> · <a href="#주요-콘텐츠">주요 콘텐츠</a> · <a href="#시스템 구조">시스템 구조</a> · <a href="#실행-방법">실행 방법</a> · <a href="#조작법">조작법</a></p>
+    <p><a href="#프로젝트-정보">프로젝트 정보</a> · <a href="#게임-프리뷰">게임 프리뷰</a> · <a href="#주요-콘텐츠">주요 콘텐츠</a> · <a href="#시스템-구조">시스템 구조</a> · <a href="#실행-방법">실행 방법</a> · <a href="#조작법">조작법</a></p>
 </div>
 
 ## 프로젝트 정보
